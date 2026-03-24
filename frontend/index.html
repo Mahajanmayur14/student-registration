@@ -1,13 +1,15 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>FitFreak Courses</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Course Registration - FitFreak</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <div class="navbar">
-  <h2>⚡ FitFreak</h2>
+  <h2>⚡ FitFreak Courses</h2>
   <div>
     <a href="login.html">Login</a>
     <a href="register.html">Register</a>
@@ -15,8 +17,25 @@
 </div>
 
 <div class="container">
-  <h1>Welcome to Course Portal</h1>
-  <p>Level up your skills 🚀</p>
+  <div class="card" style="max-width: 600px;">
+    <h1 style="color: #06b6d4; margin-bottom: 15px;">Welcome to Course Portal</h1>
+    <p style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 20px;">
+      Level up your skills 🚀 with our comprehensive online courses. Register or login to explore available courses and enroll in your desired programs.
+    </p>
+    
+    <div style="display: flex; gap: 10px; margin-top: 20px;">
+      <a href="login.html" style="flex: 1; padding: 12px; text-align: center; background: linear-gradient(135deg, #0891b2, #06b6d4); color: #0f172a; text-decoration: none; border-radius: 8px; font-weight: bold; transition: all 0.3s ease;" 
+         onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 5px 15px rgba(6, 182, 212, 0.4)';"
+         onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+        Login
+      </a>
+      <a href="register.html" style="flex: 1; padding: 12px; text-align: center; background: linear-gradient(135deg, #06b6d4, #0891b2); color: #0f172a; text-decoration: none; border-radius: 8px; font-weight: bold; transition: all 0.3s ease;"
+         onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 5px 15px rgba(6, 182, 212, 0.4)';"
+         onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+        Register
+      </a>
+    </div>
+  </div>
 </div>
 
 <script src="js/api.js"></script>
